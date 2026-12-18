@@ -45,7 +45,7 @@
     <Image Include="Mandelbrot.ico">
       <Filter>Resource Files</Filter>
     </Image>
-    <Image Include="..\..\..\Users\cycle\Downloads\mandlebrot1.jpg">
+    <Image Include="mandlebrot1.png">
       <Filter>Resource Files</Filter>
     </Image>
   </ItemGroup>
