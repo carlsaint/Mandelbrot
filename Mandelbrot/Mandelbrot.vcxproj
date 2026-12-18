@@ -135,6 +135,7 @@
     <ResourceCompile Include="Mandelbrot.rc" />
   </ItemGroup>
   <ItemGroup>
+    <Image Include="..\..\..\Users\cycle\Downloads\mandlebrot1.jpg" />
     <Image Include="Mandelbrot.ico" />
     <Image Include="small.ico" />
   </ItemGroup>
