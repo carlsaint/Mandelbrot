@@ -44,3 +44,6 @@ g++ main.cpp -o mandelbrot.exe -std=c++17 -lgdi32 -lcomctl32 -mwindows -O3
 ## License
 
 This project is open source—feel free to use, modify, and share it.
+
+<img width="782" height="592" alt="mandlebrot1" src="https://github.com/user-attachments/assets/afc46712-4ede-44f4-bbba-027f093293f9" />
+
